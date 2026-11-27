@@ -1,6 +1,6 @@
 services:
   slink:
-    image: anirdev/slink:v1.14.6
+    image: anirdev/slink:staging
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
