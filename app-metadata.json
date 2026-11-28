@@ -8,6 +8,6 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "Slink container application prepared for TerraMaster TOS",
+  "description": "Self-hosted image sharing service.",
   "submission_status": "not_submitted"
 }

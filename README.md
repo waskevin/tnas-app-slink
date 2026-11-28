@@ -4,7 +4,7 @@ TOS 应用仓库说明：Slink 的容器化部署与应用中心打包准备。
 
 ## 应用简介
 
-Slink 是一个可在自有 NAS 上运行的容器应用。
+Slink 是一个自托管图片分享服务，可在自有 NAS 上运行。
 
 - 上游项目：https://docs.slinkapp.io/
 - Docker 镜像：anirdev/slink:staging
@@ -50,5 +50,5 @@ docker run -d --name slink --restart unless-stopped -e TZ=Asia/Shanghai anirdev/
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
-- pp-metadata.json：镜像、版本和架构元数据。
+- app-metadata.json：镜像、版本和架构元数据。
 - docker-compose.yml：基础容器启动示例。
