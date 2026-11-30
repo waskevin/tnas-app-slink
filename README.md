@@ -45,7 +45,6 @@ docker run -d --name slink --restart unless-stopped -e TZ=Asia/Shanghai anirdev/
 - 上游：https://docs.slinkapp.io/
 - 镜像：https://hub.docker.com/r/anirdev/slink
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
